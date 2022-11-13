@@ -1,4 +1,4 @@
-Welcome to the `nucleus` wiki!
+Welcome to the nucleus wiki!
 
 ## Before You Read
 
