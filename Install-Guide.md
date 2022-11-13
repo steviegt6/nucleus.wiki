@@ -14,9 +14,9 @@ The following are command installation paths, if you are using Canary or PTB or 
 2. Find your vanilla `app.asar` (see previous section).
 3. Create a backup of your original file.
 4. Move the downloaded `app.asar` to the directory that contained the vanilla `app.asar`.
-5. Restart Discord via the system tray or by killing its process directly and starting it again. You may confirm that `nucleus` is installed correctly by scrolling to the bottom of the Settings sidebar.
+5. Restart Discord via the system tray or by killing its process directly and starting it again. You may confirm that nucleus is installed correctly by scrolling to the bottom of the Settings sidebar.
 
-## Uninstalling `nucleus`.
+## Uninstalling nucleus.
 
 1. Find the backed-up `app.asar` file.
 2. Replace the current `app.asar` file with that one.
